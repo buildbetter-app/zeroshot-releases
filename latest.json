@@ -1,18 +1,18 @@
 {
-  "version": "0.14.4-rc.0",
-  "pub_date": "2026-12-06T19:22:22Z",
+  "version": "0.14.5-rc.0",
+  "pub_date": "2026-12-07T20:44:56Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSit4TVNNY1kxaGdBM0VNR2VsVE9rbUZqTVJsZ1V3RWdmbkxSdnhabnpWNjFuam9uZGxVN01MdEc1dXkxdGlDVEkvdWZoejEvdWVyR01DVktEeVVLaDlxNkRWclFWZndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg0MDY2CWZpbGU6WmVyb1Nob3QgU3RhZ2luZy5hcHAudGFyLmd6CnJzeEtNa2VxYVpISGpiZXNnVEJ0eTBkbmxreGpGQ3JIdXVIVm1LTzAvemZLN1NMcnVTeGlwL1ZZVE5VWTBGRnd6NUNrVGpHR1dScjdRVkhMQXRHNEJ3PT0K",
-      "url": "https://github.com/buildbetter-app/zeroshot-releases/releases/download/zeroshot/staging/v0.14.4-rc.0/zeroshot-staging-0.14.4-rc.0-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSit4TVNNY1kxaGpwWDJiMUZFOER0OUw2V3pNZkRZZnhpZGhIU08rVnRxZUE2bFNvNEJxYVBVM1NqQTlXME85dFE0dTBodmVUM0VkYnhtWDdRVDBObktwZ2xlcktkZWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc0MjE3CWZpbGU6WmVyb1Nob3QgU3RhZ2luZy5hcHAudGFyLmd6CnI1WCtFaTBNMlNnNGlwb2hXVFIrYWhHTFNuZHpFSmhHSUc5Sk8vUDRCdWJUVWl6cmpPMWN1aW5TTjRHTHU2S0J6M1J5SWJ4Ky9XRFUydndEQlFtVUJ3PT0K",
+      "url": "https://github.com/buildbetter-app/zeroshot-releases/releases/download/zeroshot/staging/v0.14.5-rc.0/zeroshot-staging-0.14.5-rc.0-arm64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSit4TVNNY1kxaHVzODlLaTAxeHl6YzFJTzIzcmNqNitGU3FiVHliZ0JTTGRjL1RjdnE1NUlTZ0FQTmlOODQxczRTVmhIcUFrQXpNTG52RXozWktWWlBqT25aTHNqOVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg0MDcyCWZpbGU6WmVyb1Nob3QgU3RhZ2luZy5hcHAudGFyLmd6CnVweGkyY2xXVmFiUVMreCtmMjRaZlZvaDYrNmREZWhxRlFNZ2pTazMrUGJ6WnFzSis1QWlrVzhPS3pZS24ra2JNSVVaUmd3engycHdwbHB6ME02ZUFRPT0K",
-      "url": "https://github.com/buildbetter-app/zeroshot-releases/releases/download/zeroshot/staging/v0.14.4-rc.0/zeroshot-staging-0.14.4-rc.0-x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSit4TVNNY1kxaGlXdU5XSnJLYlBYY2VqMzRhaW1IN3JMQm5SdEV1NWdhNWtQMHpnQ1djYTRqK01PS3NzM1RWZURHN3YrT3FHeFZHL3NNS294WXBqUDJPNEhic1FyWUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc0MjM4CWZpbGU6WmVyb1Nob3QgU3RhZ2luZy5hcHAudGFyLmd6ClhNZWxqNkp0QU9OL1o5MTJlSi9GQTVRV09QMDJnblFLRzJnaGJrdjRZNmhhYzVJTWV5dlo3cTZWbmY2aWluNytWakZYQ0NOSTlxUnFMUFpKQkNid0FnPT0K",
+      "url": "https://github.com/buildbetter-app/zeroshot-releases/releases/download/zeroshot/staging/v0.14.5-rc.0/zeroshot-staging-0.14.5-rc.0-x86_64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSit4TVNNY1kxaHBpamkxVFc0V0hvVjBEemhkU1c0TW41SDZxbjJpeGZlaDZ3M0dqTlRldkJBQmVDQlNKL0grc3hnN25iMldzaERVNWNMSVdJZGtTYURJemxOT0ZGY0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg0Njc5CWZpbGU6WmVyb1Nob3QgU3RhZ2luZ18wLjE0LjQtcmMuMF94NjQtc2V0dXAuZXhlCmxKclhYWE1mSEluSzBVZzllcVRLdTRSYVRjQWgveDN1S0lhSWRNdXB3Y3B0TzNSUGxkWTdqanpqOW5ZbDI0cW1xTE01OEZTb0F2Y1ZvbFpVSjB4ekJBPT0K",
-      "url": "https://github.com/buildbetter-app/zeroshot-releases/releases/download/zeroshot/staging/v0.14.4-rc.0/zeroshot-staging-0.14.4-rc.0-x86_64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSit4TVNNY1kxaG1CUGhWS0xuY3IycndLeTE3WDE1SENTSWRuSG95MEtWNnRqQjRLd0FBY1dVREk1MzEySzF6R2Z2aFdJM2h5dEhZd3NiMEEyTGdUek9lQ3pKVXhpS2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc1OTU1CWZpbGU6WmVyb1Nob3QgU3RhZ2luZ18wLjE0LjUtcmMuMF94NjQtc2V0dXAuZXhlCm56TEhuaHhNd0FWeVRvSnhQOE9OdEFxTmlVZWtTYUg3THcrZUp2ZWNwR214Vkc3Y2FHVWRaOFQxQ010NzljTVBFVFBQbzlEc2tEWjhGMEFHU2p0ekFRPT0K",
+      "url": "https://github.com/buildbetter-app/zeroshot-releases/releases/download/zeroshot/staging/v0.14.5-rc.0/zeroshot-staging-0.14.5-rc.0-x86_64-setup.exe"
     }
   }
 }
