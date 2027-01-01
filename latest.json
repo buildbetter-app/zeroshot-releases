@@ -1,18 +1,18 @@
 {
-  "version": "0.15.4-test.1",
-  "pub_date": "2026-12-31T18:44:29Z",
+  "version": "0.15.4-test.2",
+  "pub_date": "2027-01-01T18:42:09Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSit4TVNNY1kxaGxRUlg3V21XaXlaUnRjL3hMMjFEbGJhWkpQNHcwZmdaaHMyWUZMVzVUWjQvZDM2c0Q4WjBCN0l4anNKQ3dqR0ZzYkZkcm01STJLOHBFMmtSajRxRkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzQxMjYxCWZpbGU6WmVyb1Nob3QgVGVzdGluZy5hcHAudGFyLmd6CllIQlAxTXdwemxqVS8zSlpjZWlGSkRUZjA3ZHJoVnVuL1dHZjFvaUozZkdaVThkcStBZDM3eTZLOFBkZm0wWHVOL1FtaDF2OXFyYnFkOEZ5TVYxRUN3PT0K",
-      "url": "https://github.com/buildbetter-app/zeroshot-releases/releases/download/zeroshot/testing/v0.15.4-test.1/zeroshot-testing-0.15.4-test.1-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSit4TVNNY1kxaHNvcm1WQ2w2Z2JHSlU5UmF3ZVRYSFJaVENuWlE0UkZ3OEVXbW43dWpQRFRpTkRFbW1VQVdWNlQ4MFMyR3gvVU1HYTNlalVmT1JvdTdrMm9JL1dRRkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI3NDQ1CWZpbGU6WmVyb1Nob3QgVGVzdGluZy5hcHAudGFyLmd6CmwzQjVVN1dmK3EzZ0xFM09PRnYya2xvTEtEYStidEhjTGVmWWdRYTdzM0MyVVdSUGVHUjNnT21uV3o1cXRobm5XM1hIQTZILzJ2ZHZFSWZnWTVTd0R3PT0K",
+      "url": "https://github.com/buildbetter-app/zeroshot-releases/releases/download/zeroshot/testing/v0.15.4-test.2/zeroshot-testing-0.15.4-test.2-arm64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSit4TVNNY1kxaGw4dDVYVUdDT09vWjV2ZWtmMXlSTExGZUU4blhQYUk0eUhacW94S0d6RTlJeFJIVHdORVJhUnZxd0dFRXpLb2t1SmMzL2s4T3YzVjhFZGh4M05YQUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzQxMjc1CWZpbGU6WmVyb1Nob3QgVGVzdGluZy5hcHAudGFyLmd6CldVeXkyd1FUWVFwM0I2S0J3RFAyQzQ4YlF1QW1LTG5HdS9DemF4eExkQmdLemJYSGliMlplY3RwL2Y3Y2ZOV1pNNkpDQ2JIK3JHWC91OW9OdU80UUR3PT0K",
-      "url": "https://github.com/buildbetter-app/zeroshot-releases/releases/download/zeroshot/testing/v0.15.4-test.1/zeroshot-testing-0.15.4-test.1-x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSit4TVNNY1kxaGc4dmJlRk0vQkZxbGFja1RIbXVEZ3l0QXF3eWEvTzlOYXRGNHVSVFdrNnkxRy95clZ1VStFU3VuOHZ4YnFXakJUaUdkS3VnbitoRnpRaEhiMjE2TndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI3NDMxCWZpbGU6WmVyb1Nob3QgVGVzdGluZy5hcHAudGFyLmd6Clh1SVBwc1ErQW9QcnZ4Q1NoTjRkQnpiNWduY0YvSWlrSkgzc2M1TzFtalRMTHZqMFRkY2Y0b2kranMxdWlJV0M4STBMQWs3OVRyZTd0ZzlBbnRUTUF3PT0K",
+      "url": "https://github.com/buildbetter-app/zeroshot-releases/releases/download/zeroshot/testing/v0.15.4-test.2/zeroshot-testing-0.15.4-test.2-x86_64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSit4TVNNY1kxaHU2Zmk2YTZ4MXB3NUN0Y25XbzRwS1l1c0xaSFhhVGJtSHk4N0h5Rm9IcjY1UE1XTldOWmlDcDZWYVBsT0tlSWl5L0NnS1N2NEdnNk9uc0VsN0FMSUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzQyMjU5CWZpbGU6WmVyb1Nob3QgVGVzdGluZ18wLjE1LjQtdGVzdC4xX3g2NC1zZXR1cC5leGUKWlpLNGpqRWFQTjR2MExkRmpubnhtaEsxb0UzbjJiN0Frc2JJa2FLbE12NFMxYWY4QWY5V29kQ3FIYit2Vzg4MHJCS2RibWo1emRWd0h2NjNGK0pSQ2c9PQo=",
-      "url": "https://github.com/buildbetter-app/zeroshot-releases/releases/download/zeroshot/testing/v0.15.4-test.1/zeroshot-testing-0.15.4-test.1-x86_64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSit4TVNNY1kxaG55YkozVnczK05WZ2VoRDlHdjQzUkJiNnRud2Uva2RVdTlQNjZUYUdNY3ZhcmlubERxeUYzclJDejgrWWlBd0VSd1JDWmxBcFBldWhKU2lkVC9FMGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI4NTI3CWZpbGU6WmVyb1Nob3QgVGVzdGluZ18wLjE1LjQtdGVzdC4yX3g2NC1zZXR1cC5leGUKS0p0MzNlSGY2cFp6ZWt6Z2JxR3Q0aG14THBoVEhReHVDT2VYN3lLNlNJUzQwdUpqUUM4QkNHeG9yV1pSNkFicGxpSkVibG9nbXVVUm40eDVYemNpRFE9PQo=",
+      "url": "https://github.com/buildbetter-app/zeroshot-releases/releases/download/zeroshot/testing/v0.15.4-test.2/zeroshot-testing-0.15.4-test.2-x86_64-setup.exe"
     }
   }
 }
